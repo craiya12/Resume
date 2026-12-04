@@ -1,0 +1,149 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.6in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{\Large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{2pt}{2pt}
+
+\setlist[itemize,1]{
+    leftmargin=12pt,
+    topsep=0pt,
+    itemsep=2pt,
+    parsep=0pt,
+    partopsep=0pt,
+    before=\vspace{-4pt},
+    after=\vspace{2pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{0pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        \textbf{#1} & #2 \\
+        #3 & #4 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\newcommand{\resumeSubheadingShort}[2]{
+    \vspace{2pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        #1 & #2 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Peter Park}}\\
+    \vspace{2pt}
+    Toronto, ON \quad
+    \href{mailto:parkyeounsu@gmail.com}{parkyeounsu@gmail.com} \quad
+    (647)\,554--4459 \quad
+    \href{https://www.linkedin.com/in/yeounsupark/}{linkedin.com/in/yeounsupark}
+\end{center}
+
+\vspace{-5pt}
+
+\section*{Technical Skills}
+
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+\textbf{Languages} & Python, R, SQL, VBA, MATLAB, C++ \\[2pt]
+
+\textbf{Modeling} & Regression (linear, logistic), machine learning, time series forecasting, regularization, feature selection, model selection, cross-validation \\[2pt]
+
+\textbf{Statistical} & Statistical inference, hypothesis testing, model diagnostics, Markov chains \\[2pt]
+
+\textbf{Simulation \& Decision Modeling} & Monte Carlo simulation, discrete-event simulation, expected value modeling \\[2pt]
+
+\textbf{Data \& Visualization} & Data cleaning, feature engineering, transformation, large-scale data merging, SQL querying, clustering, interactive visualizations
+\end{tabularx}
+
+\section*{Projects}
+
+\resumeSubheading
+{Credit Ratings Across CRAs}{}
+{Predictive modeling, credit risk, interactive analytics}{}
+\begin{itemize}
+    \item Achieved AUC $>$ 0.91 in credit default prediction using logistic regression and Markov chain models on 26K+ companies across 20+ years of data
+    \item Engineered temporal features from rating trajectories (upgrades/downgrades, volatility, time-in-grade) to capture credit risk dynamics
+    \item Built end-to-end Python and SQL pipeline to integrate multi-agency rating data and interactive tools to simulate default risk scenarios
+\end{itemize}
+
+
+\resumeSubheading
+{Comparative Time Series Forecasting}{}
+{Deep learning, forecasting, model evaluation}{}
+\begin{itemize}
+    \item Benchmarked LSTM, XGBoost, SARIMA, and GARCH models across 5 datasets with varying temporal structures
+    \item Tuned LSTM forecasting pipelines using lag windows, scaling, loss functions, and encoder/decoder architectures
+    \item Designed leakage-safe validation framework and evaluated forecasting accuracy using RMSE, MAE, MASE, and sMAPE
+\end{itemize}
+
+\vspace{-6pt}
+
+\resumeSubheading
+{Student Debt Modeling}{}
+{Regression, feature selection, model comparison}{}
+\begin{itemize}
+    \item Modeled institutional drivers of student debt, explaining 56.9\% of variance (Adj. $R^2$ = 0.569) across 4,930 institutions
+    \item Reduced feature space from 182 to 118 variables via feature selection
+    \item Grouped correlated predictors using epsilon-NN clustering for structured feature selection and improved interpretability
+\end{itemize}
+
+
+\vspace{-6pt}
+
+
+
+\resumeSubheading
+{Housing Prices from Population Centers}{}
+{Spatial modeling, clustering, regression}{}
+\begin{itemize}
+    \item Modeled housing price spillover effects from urban centers, achieving $R^2$ = 0.715 across 18K+ ZIP codes
+    \item Applied epsilon-ISOMAP clustering within regions to capture nonlinear spatial relationships beyond Euclidean distance
+\end{itemize}
+
+
+\vspace{-8pt}
+
+
+
+\section*{Experience}
+
+\resumeSubheading
+{Sanofi, Digital Business Analyst}{Aug 2021 -- Nov 2024}
+{North York, ON}{}
+\begin{itemize}
+    \item Led cross-functional initiative (B92) and contributed to B100/B200 projects, translating business requirements into structured data solutions across technical and non-technical teams
+    \item Collaborated with engineering, operations, and business stakeholders to develop and validate data integrations across PI Data Historian, DeltaV, and MES systems
+    \item Communicated technical concepts and system behavior to non-technical stakeholders, ensuring alignment and data integrity under GxP requirements
+\end{itemize}
+
+\section*{Education}
+
+\resumeSubheading
+{Georgia Institute of Technology}{Online}
+{Master of Science in Analytics (Analytical Tools Track)}{Expected 2026}
+\vspace{0pt}
+{\small Regression, machine learning, clustering, time series forecasting, simulation, optimization, statistical modeling}
+\vspace{1pt}
+
+\resumeSubheading
+{University of Waterloo}{Waterloo, ON}
+{Bachelor of Applied Science in Mechanical Engineering}{2021}
+\vspace{0pt}
+{\small Capstone: Warehouse Aerial Manipulator (Engineering Process Award, Wylie Systems)}
+
+\end{document}

@@ -1,0 +1,135 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.45in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{1pt}{1pt}
+
+\setlist[itemize,1]{
+    leftmargin=12pt,
+    topsep=0pt,
+    itemsep=1pt,
+    parsep=0pt,
+    partopsep=0pt,
+    before=\vspace{-5pt},
+    after=\vspace{0pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{0pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        \textbf{#1} & #2 \\
+        #3 & #4 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\newcommand{\resumeSubheadingShort}[2]{
+    \vspace{2pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        #1 & #2 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Peter Park}}\\
+    \vspace{1pt}
+    Toronto, ON \quad
+    \href{mailto:parkyeounsu@gmail.com}{parkyeounsu@gmail.com} \quad
+    (647)\,554--4459 \quad
+    \href{https://www.linkedin.com/in/yeounsupark/}{linkedin.com/in/yeounsupark}
+\end{center}
+
+\vspace{-10pt}
+
+\begin{center}
+    \textbf{Data Analyst \textbar{} SQL, Python, Forecasting, Data Integration, Stakeholder Communication}
+\end{center}
+\vspace{-5pt}
+
+\section*{Summary}
+\vspace{3pt}
+Data Analyst with 3+ years of experience translating business requirements into data workflows, validation requirements, and reporting-ready system deliverables in a GxP-regulated manufacturing environment. Currently completing an M.S. in Analytics at Georgia Tech, with hands-on experience in SQL, Python, forecasting, regression, model evaluation, and large-scale data analysis. Strong background bridging technical and non-technical teams to improve data quality, reporting readiness, and business decision-making.
+
+\section*{Experience}
+
+\resumeSubheading
+{Sanofi, Digital Business Analyst}{Aug 2021 -- Nov 2024}
+{North York, ON}{}
+\begin{itemize}
+    \item Led and supported cross-functional data and systems initiatives across B92, B100, and B200 projects, translating business requirements into structured data and integration deliverables
+    \item Collaborated with engineering, operations, and business stakeholders to validate data integrations across PI Data Historian, DeltaV, and MES systems in a GxP-regulated environment
+    \item Supported data integrity and reporting readiness by clarifying system behavior, data dependencies, and integration logic across multiple operational systems
+    \item Partnered with stakeholders to investigate source-system issues, document validation requirements, and support reliable reporting from operational manufacturing systems
+\end{itemize}
+
+\resumeSubheading
+{Bombardier, Quality Project Coordinator}{Sep 2018 -- Dec 2018}
+{North York, ON}{Co-op}
+\begin{itemize}
+    \item Automated repetitive quality-control tracking tasks and built Excel/VBA dashboards to improve final-check visibility and process efficiency for the Global 7000/8000 program
+\end{itemize}
+
+\section*{Projects}
+
+\resumeSubheading
+{Credit Risk Default Prediction Across 26K+ Companies}{}
+{Credit ratings, default prediction, Markov chains, logistic regression}{}
+\begin{itemize}
+    \item Used Python and SQL to parse, harmonize, and validate 12GB of public credit-rating agency data into a dataset of 26K companies across six CRAs and 20+ years of rating history
+    \item Built rare-event logistic regression default model (AUC = 0.9102, accuracy = 0.8093, Brier = 0.0250) and Markov rating-transition model (RMSE = 0.0460, KL = 0.0027)
+\end{itemize}
+
+
+\resumeSubheading
+{Forecasting Model Benchmarking Across Five Business Time Series}{}
+{Forecasting, model evaluation, time series analytics}{}
+\begin{itemize}
+    \item Compared naive, seasonal naive, trend/seasonality, SARIMA, GARCH, recursive XGBoost, and tuned LSTM models across air quality, bike usage, illness, weather, and water-flow series
+    \item Evaluated forecasting accuracy, stability, and interpretability under temporal holdout validation, using RMSE, MAE, MASE, and sMAPE to compare model tradeoffs
+\end{itemize}
+
+
+
+\resumeSubheading
+{Predictive Analysis of Student Debt Drivers Across 4,930 Institutions}{}
+{Regression, feature selection, institutional analytics}{}
+\begin{itemize}
+    \item Analyzed College Scorecard, College Board, and ACS data merged across 4,930 institutions to identify institutional and economic drivers of median student debt
+    \item Reduced 182 predictors to 118 using regularization and feature-selection methods, improving interpretability while ensemble benchmarks explained up to 79.1\% of variance
+\end{itemize}
+
+\section*{Technical Skills}
+
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+\textbf{Languages} & SQL, Python, R, VBA, MATLAB, C++ \\[2pt]
+\textbf{Data Analysis} & Data cleaning, data validation, SQL querying, large-scale data merging, feature engineering, data quality checks, reporting readiness \\[1pt]
+\textbf{Analytics \& Modeling} & Regression, logistic regression, forecasting, machine learning, cross-validation, feature selection, model evaluation \\[1pt]
+\textbf{Visualization} & Excel/VBA dashboards, interactive visualizations, stakeholder-facing summaries
+\end{tabularx}
+
+\section*{Education}
+
+\resumeSubheading
+{Georgia Institute of Technology}{Online}
+{Master of Science in Analytics, Analytical Tools Track (In Progress)}{Expected 2026}
+
+\resumeSubheading
+{University of Waterloo}{Waterloo, ON}
+{Bachelor of Applied Science in Mechanical Engineering}{2021}
+
+\end{document}
