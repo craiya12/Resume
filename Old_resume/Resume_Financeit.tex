@@ -1,0 +1,190 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.6in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{\Large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{2pt}{2pt}
+
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\setlist[itemize,1]{
+    leftmargin=12pt,
+    topsep=0pt,
+    itemsep=2pt,
+    parsep=0pt,
+    partopsep=0pt,
+    before=\vspace{-4pt},
+    after=\vspace{2pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{0pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        \textbf{#1} & #2 \\
+        #3 & #4 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\newcommand{\resumeSubheadingShort}[2]{
+    \vspace{2pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        #1 & #2 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Peter Park}}\\
+    \vspace{5pt}
+    Toronto, ON \quad
+    \href{mailto:parkyeounsu@gmail.com}{parkyeounsu@gmail.com}
+    \quad
+    (647)\,554--4459 \quad
+    \href{https://www.linkedin.com/in/yeounsupark/}
+    {linkedin.com/in/yeounsupark}
+\end{center}
+
+\vspace{-10pt}
+
+% ============================================================
+% SKILLS
+% ============================================================
+
+\section*{Skills}
+
+\noindent Python, SQL, R, Excel, scikit-learn, pandas, NumPy,
+XGBoost, PyTorch, Git, credit risk modeling, probability of default,
+statistical modeling, machine learning, behavioral modeling,
+regression analysis, feature engineering, model validation,
+model interpretability, cross-validation, hyperparameter tuning,
+statistical inference, hypothesis testing, regularization,
+survival analysis, time series forecasting, Monte Carlo simulation,
+clustering, data pipelines, data visualization
+
+% ============================================================
+% PROJECTS
+% ============================================================
+
+\section*{Projects}
+
+\resumeSubheading
+{Corporate Credit Risk Prediction}{}
+{Credit risk modeling, probability of default, scenario analysis}{}
+\begin{itemize}
+    \item Achieved AUC $>$ 0.91 in credit default prediction
+    using logistic regression and Markov chain models on
+    26K+ companies across 20+ years of historical data
+    \item Engineered temporal risk indicators from rating
+    transitions, volatility, and duration to capture evolving
+    credit risk beyond static credit ratings
+    \item Built an end-to-end Python and SQL pipeline to
+    integrate and process multi-agency credit rating data
+    for predictive risk modeling
+    \item Developed interactive analytical tools to evaluate
+    default probabilities under alternative credit risk scenarios
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Lake Forest College -- Analytics Practicum}{}
+{Behavioral modeling, survival analysis, segmentation}{}
+\begin{itemize}
+    \item Developed logistic regression and random forest
+    models to predict application behavior, capturing
+    47\% of applicants within the top 10\% of ranked prospects
+    \item Applied survival analysis and K-means clustering
+    to identify behavioral patterns, high-potential segments,
+    and key conversion windows
+    \item Presented model findings and actionable recruitment
+    strategies to college executive leadership to support
+    targeted outreach and resource allocation
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Student Debt Modeling}{}
+{Financial analytics, regularization, model interpretability}{}
+\begin{itemize}
+    \item Modeled institutional drivers of student debt,
+    explaining 56.9\% of variance (Adj. $R^2 = 0.569$)
+    across 4,930 institutions
+    \item Reduced feature space by 35\% using epsilon-NN
+    clustering, Lasso, and Elastic Net to improve model
+    interpretability and reduce complexity
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Comparative Time Series Forecasting}{}
+{Statistical forecasting, machine learning, model validation}{}
+\begin{itemize}
+    \item Benchmarked LSTM, XGBoost, SARIMA, and GARCH
+    forecasting models across 5 datasets
+    \item Optimized predictive performance through systematic
+    evaluation of lag selection, scaling, loss functions,
+    and model architecture
+    \item Designed leakage-safe validation pipelines to assess
+    forecasting accuracy, model stability, and generalizability
+\end{itemize}
+
+% ============================================================
+% EXPERIENCE
+% ============================================================
+
+\section*{Experience}
+
+\resumeSubheading
+{Sanofi, Digital Business Analyst}{Aug 2021 -- Nov 2024}
+{North York, ON}{}
+\begin{itemize}
+    \item Led cross-functional delivery of digital manufacturing
+    solutions, translating complex operational problems into
+    practical technical requirements
+    \item Developed and validated enterprise data integrations
+    across PI Data Historian, DeltaV, and MES, enabling
+    reliable data processing between manufacturing systems
+    \item Investigated data discrepancies and integration issues
+    to ensure data accuracy, consistency, and system
+    reliability under GxP requirements
+    \item Collaborated with engineering, operations, and business
+    stakeholders to assess technical solutions and support
+    implementation and validation
+\end{itemize}
+
+% ============================================================
+% EDUCATION
+% ============================================================
+
+\section*{Education}
+
+\resumeSubheading
+{Georgia Institute of Technology}{Atlanta, GA}
+{Master of Science in Analytics}{2026}
+
+\vspace{1pt}
+
+\resumeSubheading
+{University of Waterloo}{Waterloo, ON}
+{Bachelor of Applied Science in Mechanical Engineering}{2021}
+
+{\small Engineering Process Award, Wylie Systems}
+
+\end{document}

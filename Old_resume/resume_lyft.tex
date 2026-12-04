@@ -1,0 +1,186 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.6in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{\Large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{2pt}{2pt}
+
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\setlist[itemize,1]{
+    leftmargin=12pt,
+    topsep=0pt,
+    itemsep=2pt,
+    parsep=0pt,
+    partopsep=0pt,
+    before=\vspace{-4pt},
+    after=\vspace{2pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{0pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        \textbf{#1} & #2 \\
+        #3 & #4 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Peter Park}}\\
+    \vspace{5pt}
+    Toronto, ON \quad
+    \href{mailto:parkyeounsu@gmail.com}{parkyeounsu@gmail.com}
+    \quad
+    (647)\,554--4459 \quad
+    \href{https://www.linkedin.com/in/yeounsupark/}
+    {linkedin.com/in/yeounsupark}
+\end{center}
+
+\vspace{-10pt}
+
+% ============================================================
+% SKILLS
+% ============================================================
+
+\section*{Skills}
+
+\noindent SQL, Python, R, pandas, NumPy, scikit-learn, Git,
+data pipelines, data integration, data validation, data quality,
+data cleaning, business metrics, metric development,
+exploratory data analysis, data visualization, statistical analysis,
+predictive modeling, regression analysis, hypothesis testing,
+feature engineering, model evaluation, machine learning,
+clustering, time series forecasting, survival analysis,
+XGBoost, PyTorch
+
+% ============================================================
+% EXPERIENCE
+% ============================================================
+
+\section*{Experience}
+
+\resumeSubheading
+{Sanofi, Digital Business Analyst}{Aug 2021 -- Nov 2024}
+{North York, ON}{}
+\begin{itemize}
+    \item Led cross-functional delivery of manufacturing data
+    solutions, translating operational and business needs
+    into technical requirements
+
+    \item Developed and validated end-to-end data integrations
+    across PI Data Historian, DeltaV, and MES, enabling
+    reliable data exchange between manufacturing systems
+
+    \item Executed GxP-compliant validation and investigated
+    data discrepancies to ensure data accuracy, completeness,
+    consistency, and system reliability
+
+    \item Partnered with engineering, operations, and business
+    stakeholders to define data requirements, resolve
+    integration issues, and deliver technical solutions
+\end{itemize}
+
+% ============================================================
+% PROJECTS
+% ============================================================
+
+\section*{Selected Projects}
+
+\resumeSubheading
+{Lake Forest College -- Analytics Practicum}{}
+{Business metrics, conversion analytics, customer segmentation}{}
+\begin{itemize}
+    \item Defined application and enrollment conversion metrics
+    and transformed raw recruitment records into analysis-ready
+    datasets
+
+    \item Captured 47\% of applicants within the top 10\%
+    of ranked prospects and identified high-potential
+    segments and key outreach windows
+
+    \item Presented data-driven recruitment strategies to
+    college executive leadership to support targeted outreach
+    and resource allocation
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Corporate Credit Risk Analytics}{}
+{SQL, data pipelines, risk metrics, interactive analytics}{}
+\begin{itemize}
+    \item Built an end-to-end Python and SQL pipeline integrating
+    multi-agency credit rating data for 26K+ companies
+    across 20+ years
+
+    \item Developed risk indicators based on rating transitions,
+    volatility, and duration to capture risk beyond static
+    credit ratings
+
+    \item Achieved AUC $>$ 0.91 in credit default prediction
+    and developed interactive tools to evaluate default
+    risk scenarios
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Comparative Time Series Forecasting}{}
+{Time series analytics, performance metrics, model evaluation}{}
+\begin{itemize}
+    \item Benchmarked LSTM, XGBoost, SARIMA, and GARCH
+    forecasting models across 5 datasets
+
+    \item Designed leakage-safe validation pipelines and
+    standardized performance metrics to ensure consistent
+    forecasting accuracy comparisons
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Spatial Housing Price Modeling}{}
+{Geospatial analytics, regional segmentation, regression}{}
+\begin{itemize}
+    \item Modeled geographic housing price spillover effects,
+    achieving $R^2 = 0.715$ across 18K+ ZIP codes
+
+    \item Applied spatial clustering to capture nonlinear
+    geographic relationships and regional patterns
+    beyond Euclidean distance
+\end{itemize}
+
+% ============================================================
+% EDUCATION
+% ============================================================
+
+\section*{Education}
+
+\resumeSubheading
+{Georgia Institute of Technology}{Atlanta, GA}
+{Master of Science in Analytics}{2026}
+
+\vspace{1pt}
+
+\resumeSubheading
+{University of Waterloo}{Waterloo, ON}
+{Bachelor of Applied Science in Mechanical Engineering}{2021}
+
+{\small Engineering Process Award, Wylie Systems}
+
+\end{document}

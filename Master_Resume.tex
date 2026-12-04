@@ -1,0 +1,165 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.6in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{\Large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{2pt}{2pt}
+
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+
+\setlist[itemize,1]{
+    leftmargin=12pt,
+    topsep=0pt,
+    itemsep=2pt,
+    parsep=0pt,
+    partopsep=0pt,
+    before=\vspace{-4pt},
+    after=\vspace{2pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{0pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        \textbf{#1} & #2 \\
+        #3 & #4 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\newcommand{\resumeSubheadingShort}[2]{
+    \vspace{2pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        #1 & #2 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Peter Park}}\\
+    \vspace{5pt}
+    \href{mailto:parkyeounsu@gmail.com}{parkyeounsu@gmail.com} \quad
+    (647)\,554--4459 \quad
+    \href{https://www.linkedin.com/in/yeounsupark/}{linkedin.com/in/yeounsupark}
+\end{center}
+
+\vspace{-10pt}
+
+\section*{Skills}
+
+\noindent\textbf{Languages \& Libraries:} Python, SQL, R, scikit-learn, pandas, NumPy, XGBoost, PyTorch, Git \\[2pt]
+\textbf{Machine Learning \& Statistics:} Predictive modeling, regression analysis, clustering, regularization, statistical inference, hypothesis testing, model evaluation, cross-validation, hyperparameter tuning, time series forecasting, survival analysis, Monte Carlo simulation \\[2pt]
+\textbf{Data Analytics:} Data cleaning, exploratory data analysis, feature engineering, data pipelines, data visualization
+
+
+\section*{Experience}
+
+\resumeSubheading
+{Sanofi, Digital Business Analyst}{Aug 2021 -- Nov 2024}
+{North York, ON}{}
+\begin{itemize}
+    \item Supported \$800M and \$925M facility projects by developing cross-system data pipelines and technical implementation frameworks to address operational needs
+    \item Established reliable data accessibility across 42 manufacturing processes within a 263,000-square-foot facility, connecting operational and enterprise systems
+    \item Improved storage efficiency by 60\% by optimizing enterprise database parameters and collection protocols while maintaining data integrity
+\end{itemize}
+
+
+
+\section*{Projects}
+
+
+\resumeSubheading
+{Lake Forest College -- Analytics Practicum}{}
+{Predictive modeling, market segmentation, recruitment strategy}{}
+\begin{itemize}
+    \item Developed a tiered recruitment strategy by ranking prospective students using logistic regression and random forest models, capturing 47\% of applicants within the top 10\% of prospects
+    \item Enabled targeted marketing strategies by identifying distinct prospect segments, conversion potential, and key outreach windows using K-means clustering and survival analysis
+    \item Identified potential geographic markets for recruitment expansion and presented data-driven recommendations to college leadership to optimize resource allocation
+\end{itemize}
+
+
+\vspace{2pt}
+
+
+\resumeSubheading
+{Corporate Credit Risk Prediction}{}
+{Predictive modeling, credit risk, interactive analytics}{}
+\begin{itemize}
+    \item Achieved AUC $>$ 0.91 in credit default prediction using logistic regression and Markov chain models on 26K+ companies across 20+ years of data
+    \item Incorporated rating transitions, volatility, and duration to capture default risk beyond static credit ratings
+    \item Built end-to-end Python and SQL pipeline to integrate multi-agency rating data and interactive tools to simulate default risk scenarios
+\end{itemize}
+
+
+\vspace{2pt}
+
+\resumeSubheading
+{Comparative Time Series Forecasting}{}
+{Deep learning, forecasting, model evaluation}{}
+\begin{itemize}
+    \item Benchmarked LSTM, XGBoost, SARIMA, and GARCH forecasting models across 5 datasets
+    \item Optimized LSTM performance through lag selection, scaling, loss functions, and architecture tuning
+    \item Designed leakage-safe validation pipelines to evaluate forecasting accuracy and model generalizability
+\end{itemize}
+
+
+\vspace{2pt}
+
+
+\resumeSubheading
+{Student Debt Modeling}{}
+{Regression, feature selection, model comparison}{}
+\begin{itemize}
+    \item Modeled institutional drivers of student debt, explaining 56.9\% of variance (Adj. $R^2$ = 0.569) across 4,930 institutions
+    \item Reduced feature space by 35\% using epsilon-NN clustering, Lasso, and Elastic Net to improve interpretability
+\end{itemize}
+
+
+
+\vspace{2pt}
+
+
+\resumeSubheading
+{Spatial Housing Price Modeling}{}
+{Spatial modeling, clustering, regression}{}
+\begin{itemize}
+    \item Modeled housing price spillover effects from urban centers, achieving $R^2$ = 0.715 across 18K+ ZIP codes
+    \item Applied epsilon-ISOMAP clustering within regions to capture nonlinear spatial relationships beyond Euclidean distance
+\end{itemize}
+
+
+\vspace{-10pt}
+
+
+
+
+
+\section*{Education}
+
+\resumeSubheading
+{Georgia Institute of Technology}{Atlanta, GA}
+{Master of Science in Analytics}{2026}
+\vspace{0pt}
+\vspace{1pt}
+
+\resumeSubheading
+{University of Waterloo}{Waterloo, ON}
+{Bachelor of Applied Science in Mechanical Engineering}{2021}
+\vspace{0pt}
+{\small Engineering Process Award, Wylie Systems}
+
+\end{document}
