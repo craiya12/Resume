@@ -1,0 +1,197 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.6in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{\Large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{2pt}{2pt}
+
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\setlist[itemize,1]{
+    leftmargin=12pt,
+    topsep=0pt,
+    itemsep=2pt,
+    parsep=0pt,
+    partopsep=0pt,
+    before=\vspace{-4pt},
+    after=\vspace{2pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{0pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        \textbf{#1} & #2 \\
+        #3 & #4 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\newcommand{\resumeSubheadingShort}[2]{
+    \vspace{2pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        #1 & #2 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Peter Park}}\\
+    \vspace{5pt}
+    \href{mailto:parkyeounsu@gmail.com}{parkyeounsu@gmail.com}
+    \quad
+    (647)\,554--4459 \quad
+    \href{https://www.linkedin.com/in/yeounsupark/}
+    {linkedin.com/in/yeounsupark}
+\end{center}
+
+\vspace{-10pt}
+
+% ============================================================
+% SKILLS
+% ============================================================
+
+\section*{Skills}
+
+\textbf{Languages \& Libraries:} Python, SQL, R, scikit-learn,
+pandas, NumPy, XGBoost, PyTorch, Git
+
+\textbf{Quantitative Modeling:} Financial modeling,
+credit risk modeling, volatility modeling, time series forecasting,
+statistical inference, hypothesis testing, regression analysis,
+Monte Carlo simulation, machine learning, regularization,
+model validation
+
+\textbf{Data Analytics:} Data pipelines, data integration,
+data validation, data cleaning, feature engineering,
+exploratory data analysis, data visualization
+
+% ============================================================
+% EXPERIENCE
+% ============================================================
+
+\section*{Experience}
+
+\resumeSubheading
+{Sanofi, Digital Business Analyst}{Aug 2021 -- Nov 2024}
+{North York, ON}{}
+\begin{itemize}
+    \item Supported \$800M and \$925M facility projects by
+    developing cross-system data pipelines and technical
+    implementation frameworks
+
+    \item Established reliable data accessibility across 42
+    manufacturing processes within a 263,000-square-foot
+    facility, connecting operational and enterprise systems
+
+    \item Improved storage efficiency by 60\% by optimizing
+    database parameters and collection protocols while
+    maintaining data integrity
+
+    \item Partnered with engineering and operations teams to
+    validate data integrations and resolve data discrepancies
+    under GxP requirements
+\end{itemize}
+
+% ============================================================
+% PROJECTS
+% ============================================================
+
+\section*{Projects}
+
+\resumeSubheading
+{Corporate Credit Risk Prediction}{}
+{Quantitative risk modeling, financial analytics, scenario analysis}{}
+\begin{itemize}
+    \item Achieved AUC $>$ 0.91 in credit default prediction
+    using logistic regression and Markov chain models on
+    26K+ companies across 20+ years of data
+
+    \item Engineered temporal risk indicators from rating
+    transitions, volatility, and duration to quantify
+    credit risk beyond static ratings
+
+    \item Built end-to-end Python and SQL pipelines integrating
+    multi-agency credit ratings and interactive tools
+    for default risk scenario analysis
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Time Series Forecasting and Financial Volatility Modeling}{}
+{Quantitative research, statistical forecasting, model validation}{}
+\begin{itemize}
+    \item Benchmarked LSTM, XGBoost, SARIMA, and GARCH
+    forecasting models across 5 datasets
+
+    \item Applied ARIMA and GARCH models to daily and
+    weekly AAPL price series to analyze temporal dynamics
+    and conditional volatility
+
+    \item Developed leakage-safe validation pipelines and
+    optimized model configurations to evaluate out-of-sample
+    forecasting performance
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Lake Forest College -- Analytics Practicum}{}
+{Predictive modeling, segmentation, decision support}{}
+\begin{itemize}
+    \item Captured 47\% of applicants within the top 10\%
+    of ranked prospects using logistic regression and
+    random forest models
+
+    \item Identified market segments and conversion patterns
+    using clustering and survival analysis, presenting
+    actionable recommendations to college leadership
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Student Debt Modeling}{}
+{Financial analytics, regularization, statistical modeling}{}
+\begin{itemize}
+    \item Modeled institutional drivers of student debt,
+    achieving adjusted $R^2 = 0.569$ across 4,930 institutions
+
+    \item Reduced feature space by 35\% using epsilon-NN
+    clustering, Lasso, and Elastic Net to improve
+    model interpretability
+\end{itemize}
+
+% ============================================================
+% EDUCATION
+% ============================================================
+
+\section*{Education}
+
+\resumeSubheading
+{Georgia Institute of Technology}{Atlanta, GA}
+{Master of Science in Analytics}{2026}
+
+\vspace{1pt}
+
+\resumeSubheading
+{University of Waterloo}{Waterloo, ON}
+{Bachelor of Applied Science in Mechanical Engineering}{2021}
+
+{\small Engineering Process Award, Wylie Systems}
+
+\end{document}

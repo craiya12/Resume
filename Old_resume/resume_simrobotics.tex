@@ -1,0 +1,196 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.6in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{\Large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{2pt}{2pt}
+
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\setlist[itemize,1]{
+    leftmargin=12pt,
+    topsep=0pt,
+    itemsep=2pt,
+    parsep=0pt,
+    partopsep=0pt,
+    before=\vspace{-4pt},
+    after=\vspace{2pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{0pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        \textbf{#1} & #2 \\
+        #3 & #4 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\newcommand{\resumeSubheadingShort}[2]{
+    \vspace{2pt}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+        #1 & #2 \\
+    \end{tabularx}
+    \vspace{0pt}
+}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Peter Park}}\\
+    \vspace{5pt}
+    \href{mailto:parkyeounsu@gmail.com}{parkyeounsu@gmail.com}
+    \quad
+    (647)\,554--4459 \quad
+    \href{https://www.linkedin.com/in/yeounsupark/}
+    {linkedin.com/in/yeounsupark}
+\end{center}
+
+\vspace{-10pt}
+
+% ============================================================
+% SKILLS
+% ============================================================
+
+\section*{Skills}
+
+\textbf{Languages \& Tools:} Python, SQL, R, Excel,
+scikit-learn, pandas, NumPy, XGBoost, PyTorch, Git
+
+\textbf{Machine Learning \& Statistics:} Predictive modeling,
+regression analysis, classification, clustering, statistical
+inference, hypothesis testing, regularization, model evaluation,
+cross-validation, hyperparameter tuning, time series forecasting,
+survival analysis
+
+\textbf{Data Analytics:} Data cleaning, data validation,
+exploratory data analysis, feature engineering, data pipelines,
+data integration, data visualization, analytical reporting
+
+% ============================================================
+% EXPERIENCE
+% ============================================================
+
+\section*{Experience}
+
+\resumeSubheading
+{Sanofi, Digital Business Analyst}{Aug 2021 -- Nov 2024}
+{North York, ON}{}
+\begin{itemize}
+    \item Supported \$800M and \$925M facility projects by
+    developing cross-system data pipelines and technical
+    solutions to address operational needs
+
+    \item Established reliable data accessibility across 42
+    manufacturing processes within a 263,000-square-foot
+    facility, connecting operational and enterprise systems
+
+    \item Improved storage efficiency by 60\% by optimizing
+    database parameters and collection protocols while
+    maintaining data integrity
+
+    \item Collaborated with engineering and operations teams
+    to validate data integrations, resolve discrepancies,
+    and ensure data accuracy and consistency
+\end{itemize}
+
+% ============================================================
+% PROJECTS
+% ============================================================
+
+\section*{Projects}
+
+\resumeSubheading
+{Corporate Credit Risk Prediction}{}
+{Machine learning, predictive modeling, data pipelines}{}
+\begin{itemize}
+    \item Achieved AUC $>$ 0.91 in credit default prediction
+    using logistic regression and Markov chain models on
+    26K+ companies across 20+ years of data
+
+    \item Engineered temporal features from rating transitions,
+    volatility, and duration to improve risk characterization
+
+    \item Built end-to-end Python and SQL pipelines integrating
+    multi-agency credit data and interactive analytical tools
+    for default risk scenario analysis
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Lake Forest College -- Analytics Practicum}{}
+{Business analytics, predictive modeling, customer segmentation}{}
+\begin{itemize}
+    \item Cleaned and analyzed recruitment data, developing
+    predictive models that captured 47\% of applicants
+    within the top 10\% of ranked prospects
+
+    \item Identified prospect segments, conversion patterns,
+    and key outreach windows using K-means clustering
+    and survival analysis
+
+    \item Presented analytical findings and data-driven
+    recommendations to college leadership to support
+    targeted recruitment and resource allocation
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Comparative Time Series Forecasting}{}
+{Machine learning, statistical forecasting, model validation}{}
+\begin{itemize}
+    \item Developed and benchmarked LSTM, XGBoost,
+    SARIMA, and GARCH forecasting models across 5 datasets
+
+    \item Optimized LSTM performance through lag selection,
+    scaling, loss functions, and architecture tuning
+
+    \item Designed leakage-safe validation pipelines to assess
+    forecasting accuracy and model generalizability
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+{Student Debt Modeling}{}
+{Statistical analysis, feature selection, model interpretability}{}
+\begin{itemize}
+    \item Modeled institutional drivers of student debt,
+    achieving adjusted $R^2 = 0.569$ across 4,930 institutions
+
+    \item Reduced feature space by 35\% using epsilon-NN
+    clustering, Lasso, and Elastic Net to improve interpretability
+\end{itemize}
+
+% ============================================================
+% EDUCATION
+% ============================================================
+
+\section*{Education}
+
+\resumeSubheading
+{Georgia Institute of Technology}{Atlanta, GA}
+{Master of Science in Analytics}{2026}
+
+\vspace{1pt}
+
+\resumeSubheading
+{University of Waterloo}{Waterloo, ON}
+{Bachelor of Applied Science in Mechanical Engineering}{2021}
+
+
+\end{document}
